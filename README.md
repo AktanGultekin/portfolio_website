@@ -1,40 +1,98 @@
 # Portfolio Website
 
-Personal portfolio site built with [Next.js](https://nextjs.org), React 19 and Tailwind CSS 4.
+Personal portfolio site for **Aktan GÜLTEKİN** — Software Developer. Built with [Next.js 16](https://nextjs.org), React 19 and Tailwind CSS 4.
 
 **Live demo:** <https://portfolio-website-rose-beta-25.vercel.app/>
 
-## Getting Started
+## Features
 
-First, run the development server:
+- 🌐 **Bilingual** — Turkish / English toggle
+- 🌙 **Dark mode** — system-aware with manual override
+- 📱 **Fully responsive** — mobile-first design
+- ✨ **Scroll animations** — IntersectionObserver-based reveal effects
+- 🧭 **Active section tracking** — navbar highlights the current section
+- ⬆️ **Back to top** button
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Sections
+
+| Section | Description |
+|---------|-------------|
+| **Hero / About** | Name, title, short bio, social links (GitHub, LinkedIn) |
+| **Projects** | 3 featured projects with tags and external links |
+| **Skills** | Categorized tech stack (Languages & Web, Data & AI, Tools) |
+| **Experience** | Work history + education timeline |
+| **Contact** | Email link + social media |
+
+## Tech Stack
+
+- **Framework:** [Next.js 16](https://nextjs.org) (App Router)
+- **UI:** React 19, Tailwind CSS 4
+- **Language:** TypeScript
+- **Font:** Geist (via `next/font`)
+- **Deployment:** Vercel
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── layout.tsx          # Root layout (metadata, fonts)
+│   ├── page.tsx            # Main page — assembles all sections
+│   └── icon.svg            # Favicon
+├── components/
+│   ├── Navbar.tsx          # Fixed navbar with language & dark mode toggles
+│   ├── Hero.tsx            # Intro / about section
+│   ├── Projects.tsx        # Project cards grid
+│   ├── Skills.tsx          # Categorized skills display
+│   ├── Experience.tsx      # Work experience + education timeline
+│   ├── Contact.tsx         # Contact info & social links
+│   ├── Footer.tsx          # Footer with copyright
+│   ├── Reveal.tsx          # Scroll-triggered animation wrapper
+│   └── BackToTop.tsx       # Floating back-to-top button
+├── data/
+│   └── content.ts          # All site content (TR & EN) — single source of truth
+└── lib/
+    └── utils.ts            # Shared utilities
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Install dependencies and start the dev server:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+### Production Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Customization
+
+All site content (text, projects, skills, experience, contact info) lives in a single file:
+
+```
+src/data/content.ts
+```
+
+Edit this file to update any text in both Turkish and English. No component changes needed.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy is via the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme):
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push this repo to GitHub
+2. Import it in Vercel
+3. Deploy — no extra configuration needed
+
+## Learn More
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [React Documentation](https://react.dev)
