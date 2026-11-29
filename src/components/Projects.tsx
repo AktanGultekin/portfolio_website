@@ -31,16 +31,22 @@ export default function Projects({ content, language }: ProjectsProps) {
                 </svg>
               </div>
 
-              <a
-                href={project.link || "#"}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block"
-              >
-                <h3 className="text-lg font-semibold mb-2 group-hover:text-blue-500 transition-colors">
+              {project.link ? (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block"
+                >
+                  <h3 className="text-lg font-semibold mb-2 group-hover:text-blue-500 transition-colors">
+                    {project.title}
+                  </h3>
+                </a>
+              ) : (
+                <h3 className="text-lg font-semibold mb-2">
                   {project.title}
                 </h3>
-              </a>
+              )}
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
                 {project.description}
               </p>
@@ -72,17 +78,19 @@ export default function Projects({ content, language }: ProjectsProps) {
                 </a>
               )}
 
-              {/* Arrow icon - links to GitHub */}
-              <a
-                href={project.link || "#"}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity"
-              >
-                <svg className="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7m10 0v10" />
-                </svg>
-              </a>
+              {/* Arrow icon - links to GitHub (only if link exists) */}
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity"
+                >
+                  <svg className="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7m10 0v10" />
+                  </svg>
+                </a>
+              )}
             </div>
           ))}
         </div>

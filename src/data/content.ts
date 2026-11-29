@@ -53,9 +53,8 @@ export const content: Record<Language, Content> = {
       {
         title: "EvArkadaşım – Akıllı Oda Arkadaşı Eşleştirme Platformu",
         description:
-          "Bitirme projesi için AI destekli iş akışlarıyla tam frontend prototipi: 3 adımlı yaşam tarzı onboarding sihirbazı, çift yönlü ilan eşleştirme ve dinamik filtreleme/sıralama. Vitest birim testleri, localStorage oturum kalıcılığı ve GitHub Actions CI/CD hattı ile 6 kriterli uyumluluk puanlama modülü (0%–100%).",
+          "Bitirme projesi için AI destekli iş akışlarıyla tam frontend prototipi: 3 adımlı yaşam tarzı onboarding sihirbazı, çift yönlü ilan eşleştirme ve dinamik filtreleme/sıralama. Vitest birim testleri, localStorage oturum kalıcılığı ve GitHub Actions CI/CD hattı ile 6 kriterli uyumluluk puanlama modülü (0%–100%). Proje geliştirme aşamasında olduğundan kaynak kodu şu an için gizlidir.",
         tags: ["React 19", "Vite 8", "Vitest"],
-        link: "https://github.com/AktanGultekin/EvArkadasim",
         liveLink: "https://ev-arkadasi-sistemi.netlify.app",
       },
       {
@@ -146,9 +145,8 @@ export const content: Record<Language, Content> = {
       {
         title: "EvArkadaşım – Smart Roommate Matching Platform",
         description:
-          "Complete frontend prototype for a team graduation project built with AI-assisted workflows: 3-step lifestyle onboarding wizard, bidirectional listing matching, and dynamic filtering/sorting. Includes a 6-criteria compatibility scoring module (0%–100%) with Vitest unit tests, localStorage session persistence, and a GitHub Actions CI/CD pipeline.",
+          "Complete frontend prototype for a team graduation project built with AI-assisted workflows: 3-step lifestyle onboarding wizard, bidirectional listing matching, and dynamic filtering/sorting. Includes a 6-criteria compatibility scoring module (0%–100%) with Vitest unit tests, localStorage session persistence, and a GitHub Actions CI/CD pipeline. Source code is currently private as the project is still in development.",
         tags: ["React 19", "Vite 8", "Vitest"],
-        link: "https://github.com/AktanGultekin/EvArkadasim",
         liveLink: "https://ev-arkadasi-sistemi.netlify.app",
       },
       {
