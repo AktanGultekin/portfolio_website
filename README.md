@@ -4,7 +4,6 @@
 
 📍 İzmir / Urla, Türkiye
 📧 aktansoftware@gmail.com
-📱 +90 553 301 13 34
 🔗 [LinkedIn](https://linkedin.com/in/aktangultekin) | [GitHub](https://github.com/AktanGultekin)
 
 ---
@@ -81,3 +80,15 @@ Derinlik sensörü olmadan, 1280×720 2D web kamerası akışında OpenCV ve cvz
 [Kaynak Kod](https://github.com/AktanGultekin/Ascii3DModelGenerator)
 
 PyQt5 ve Python ile geliştirilmiş, STL 3D modellerini gerçek zamanlı ASCII karakterleriyle görüntüleyen masaüstü uygulaması. Yüzey normalleri üzerinden ışıklandırma, X/Y/Z ekseninde döndürme ve %1–%400 yakınlaştırma desteği.
+
+---
+
+## Bu Portfolyo Sitesi / This Portfolio Site
+
+| Teknoloji | Açıklama |
+|---|---|
+| **Next.js 16** (App Router) | React framework, SSG/SSR desteği |
+| **React 19** | UI kütüphanesi |
+| **TypeScript** | Tip güvenliği |
+| **Tailwind CSS 4** | Utility-first CSS |
+| **Vercel** | Hosting & deployment |
