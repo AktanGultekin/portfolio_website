@@ -1,4 +1,8 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Website
+
+Personal portfolio site built with [Next.js](https://nextjs.org), React 19 and Tailwind CSS 4.
+
+**Live demo:** <https://portfolio-website-rose-beta-25.vercel.app/>
 
 ## Getting Started
 
