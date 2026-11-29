@@ -12,6 +12,7 @@ interface NavbarProps {
 
 const navLinks = [
   { id: "about", tr: "Hakkımda", en: "About" },
+  { id: "skills", tr: "Yetenekler", en: "Skills" },
   { id: "projects", tr: "Projeler", en: "Projects" },
   { id: "experience", tr: "Deneyim", en: "Experience" },
   { id: "contact", tr: "İletişim", en: "Contact" },
@@ -25,11 +26,29 @@ export default function Navbar({
 }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState<string>("about");
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  // Track which section is in view for active link highlighting
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActiveSection(entry.target.id);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    navLinks.forEach((link) => {
+      const el = document.getElementById(link.id);
+      if (el) observer.observe(el);
+    });
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -53,7 +72,11 @@ export default function Navbar({
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400 transition-colors"
+                className={`text-sm font-medium transition-colors ${
+                  activeSection === link.id
+                    ? "text-blue-500 dark:text-blue-400"
+                    : "text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400"
+                }`}
               >
                 {language === "tr" ? link.tr : link.en}
               </a>
@@ -115,7 +138,11 @@ export default function Navbar({
                 key={link.id}
                 href={`#${link.id}`}
                 onClick={() => setMobileOpen(false)}
-                className="block px-3 py-2 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+                className={`block px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  activeSection === link.id
+                    ? "text-blue-500 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40"
+                    : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
+                }`}
               >
                 {language === "tr" ? link.tr : link.en}
               </a>

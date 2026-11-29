@@ -15,11 +15,26 @@ export interface Experience {
   link?: string;
 }
 
+export interface SkillCategory {
+  title: string;
+  skills: string[];
+}
+
+export interface Education {
+  degree: string;
+  school: string;
+  period: string;
+  description?: string;
+  gpa?: string;
+}
+
 export interface Content {
   name: string;
   title: string;
   about: string;
   projects: Project[];
+  skills: SkillCategory[];
+  education: Education[];
   experiences: Experience[];
   email: string;
   phone: string;
@@ -32,7 +47,7 @@ export const content: Record<Language, Content> = {
     name: "Aktan Gültekin",
     title: "Yazılım Geliştirici",
     about:
-      "Bilgisayar Mühendisliği öğrencisiyim; LLM tabanlı uygulama geliştirme, robotik yazılım modülleri ve kullanıcı testinde staj deneyimine sahibim. C# (.NET), Python, React ve SQL konularında pratik projelerle bilgisayar görüşü, yapay zekâ destekli geliştirme süreçleri ve web prototipleme üzerine çalışıyorum.",
+      "Bilgisayar Bilimleri öğrencisiyim; LLM tabanlı uygulama geliştirme, robotik yazılım modülleri ve kullanıcı testinde staj deneyimine sahibim. C# (.NET), Python, React ve SQL konularında pratik projelerle bilgisayar görüşü, yapay zekâ destekli geliştirme süreçleri ve web prototipleme üzerine çalışıyorum.",
     projects: [
       {
         title: "EvArkadaşım – Akıllı Oda Arkadaşı Eşleştirme Platformu",
@@ -49,30 +64,62 @@ export const content: Record<Language, Content> = {
         link: "https://github.com/AktanGultekin/OpenCV-Approximate-Distance-Calculator",
       },
       {
-        title: "Borsa Takip (Stock Market Tracker)",
+        title: "ASCII 3D Model Generator",
         description:
-          "Yahoo Finance verisi ve Streamlit ile finansal veri çekme, işleme ve interaktif görselleştirme prototipi.",
-        tags: ["Python", "Streamlit"],
-        link: "https://github.com/AktanGultekin/borsa-takip",
+          "PyQt5 ve Python ile geliştirilmiş, STL 3D modellerini gerçek zamanlı ASCII karakterleriyle görüntüleyen masaüstü uygulaması. Yüzey normalleri üzerinden ışıklandırma, X/Y/Z ekseninde döndürme ve %1–%400 yakınlaştırma desteği.",
+        tags: ["Python", "PyQt5", "NumPy"],
+        link: "https://github.com/AktanGultekin/Ascii3DModelGenerator",
+      },
+    ],
+    skills: [
+      {
+        title: "Programlama Dilleri & Web",
+        skills: ["C# (.NET 10)", "Python", "Java", "SQL (MSSQL, MySQL)", "JavaScript (React 18/19, Vite 8)"],
+      },
+      {
+        title: "Yapay Zekâ & Bilgisayar Görüşü",
+        skills: ["LLM Entegrasyonu (Gemini, Claude)", "Local LLMs (Qwen3.8, LM Studio)", "Agentic Workflows (VS Code + Cline)", "OpenCV", "cvzone", "NumPy", "Google Speech Recognition"],
+      },
+      {
+        title: "Araçlar",
+        skills: ["Git / GitHub", "GitHub Actions (CI/CD)", "Vitest", "ESLint", "Jupyter Notebook", "Linux"],
+      },
+    ],
+    education: [
+      {
+        degree: "Bilgisayar Bilimleri (Lisans)",
+        school: "Dokuz Eylül Üniversitesi | İzmir, Türkiye",
+        period: "2023 – Günümüz",
+        description:
+          "Yazılım geliştirme, yapay zekâ ve robotik alanlarında derinleşiyorum; bitirme projem AI destekli eşleştirme platformu üzerine.",
+        gpa: "2.72 / 4.00",
+      },
+      {
+        degree: "Bilgisayar Programcılığı (Ön Lisans)",
+        school: "İzmir Ekonomi Üniversitesi | İzmir, Türkiye",
+        period: "2020 – 2022",
+        description:
+          "Temel programlama mantığı, veri yapıları, veritabanı yönetimi ve web geliştirme üzerine yoğun bir müfredatla donanım kazandım.",
+        gpa: "3.38 / 4.00",
       },
     ],
     experiences: [
       {
-        role: "Staj Yazılım Geliştirici",
+        role: "Stajyer Yazılım Geliştirici",
         company: "Humanas",
         period: "Haz 2026 – Ağu 2026",
         description:
           "Şirket ürünlerinde kullanıcı testi gerçekleştirip bulguları ürün iyileştirmelerini desteklemek için raporladım. C# (.NET 10) ile adayların GitHub depolarını çekip teknik başvuruları şirket rubriklerine göre Gemini ve Claude API'leri kullanarak değerlendiren, yapılandırılmış CSV ve Markdown raporları üreten yapay zekâ destekli uygulamanın ~%90–95'ini geliştirdim.",
       },
       {
-        role: "Yazılım Geliştirici Stajyeri",
+        role: "Stajyer Yazılım Geliştirici ",
         company: "Lacivert Bilişim | İzmir, Türkiye",
         period: "Tem 2024 – Ağu 2024",
         description:
           "Python ile otonom restoran servis robotu Ar-Ge projesine (Lassist) katkıda bulundum. Google Speech Recognition ve RegEx ile konuşma-metne çeviri ve kural tabanlı diyalog işleme modülleri geliştirdim; monoküler OpenCV yüz yakınlık modülünü entegre ettim. İç mekân navigasyonu için LiDAR ve EKF tabanlı SLAM yaklaşımlarında teknik literatür ve mimari araştırması yaptım.",
       },
       {
-        role: "Frontend Geliştirici Stajyeri",
+        role: "Stajyer Frontend Geliştirici ",
         company: "Lacivert Bilişim | İzmir, Türkiye",
         period: "Haz 2022 – Ağu 2022",
         description:
@@ -109,16 +156,48 @@ export const content: Record<Language, Content> = {
         link: "https://github.com/AktanGultekin/OpenCV-Approximate-Distance-Calculator",
       },
       {
-        title: "Borsa Takip (Stock Market Tracker)",
+        title: "ASCII 3D Model Generator",
         description:
-          "Financial data fetching, processing, and interactive visualization prototype using Yahoo Finance data and Streamlit.",
-        tags: ["Python", "Streamlit"],
-        link: "https://github.com/AktanGultekin/borsa-takip",
+          "Desktop application built with PyQt5 and Python that renders STL 3D models in real-time using ASCII characters. Features surface-normal-based lighting, X/Y/Z axis rotation, and 1%–400% zoom support.",
+        tags: ["Python", "PyQt5", "NumPy"],
+        link: "https://github.com/AktanGultekin/Ascii3DModelGenerator",
+      },
+    ],
+    skills: [
+      {
+        title: "Languages & Web",
+        skills: ["C# (.NET 10)", "Python", "Java", "SQL (MSSQL, MySQL)", "JavaScript (React 18/19, Vite 8)"],
+      },
+      {
+        title: "AI & Computer Vision",
+        skills: ["LLM Integration (Gemini, Claude)", "Local LLMs (Qwen3.8, LM Studio)", "Agentic Workflows (VS Code + Cline)", "OpenCV", "cvzone", "NumPy", "Google Speech Recognition"],
+      },
+      {
+        title: "Tools",
+        skills: ["Git / GitHub", "GitHub Actions (CI/CD)", "Vitest", "ESLint", "Jupyter Notebook", "Linux"],
+      },
+    ],
+    education: [
+      {
+        degree: "B.Sc. in Computer Science",
+        school: "Dokuz Eylül University | İzmir, Türkiye",
+        period: "2023 – Present",
+        description:
+          "Specializing in software development, AI, and robotics; my graduation project is an AI-powered matching platform.",
+        gpa: "2.72 / 4.00",
+      },
+      {
+        degree: "Associate Degree in Computer Programming",
+        school: "İzmir University of Economics | İzmir, Türkiye",
+        period: "2020 – 2022",
+        description:
+          "Built a strong foundation in programming fundamentals, data structures, database management, and web development.",
+        gpa: "3.38 / 4.00",
       },
     ],
     experiences: [
       {
-        role: "Intern Software Developer",
+        role: " Software Developer Intern",
         company: "Humanas",
         period: "Jun 2026 – Aug 2026",
         description:

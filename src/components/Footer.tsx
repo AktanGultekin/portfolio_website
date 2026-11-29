@@ -21,6 +21,19 @@ export default function Footer({ language }: FooterProps) {
           © {year} Aktan Gültekin.{" "}
           {language === "tr" ? "Tüm hakları saklıdır." : "All rights reserved."}
         </p>
+
+        {/* CV Download */}
+        <a
+          href="/cv.pdf"
+          download="Aktan-Gultekin-CV.pdf"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-blue-500/40 text-blue-600 dark:text-blue-400 text-sm font-medium hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-colors"
+        >
+          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+          </svg>
+          {language === "tr" ? "CV'yi İndir" : "Download CV"}
+        </a>
+
         <p className="text-xs">
           {language === "tr"
             ? "Next.js & Tailwind CSS ile geliştirildi"

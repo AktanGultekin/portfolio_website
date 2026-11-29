@@ -1,4 +1,5 @@
 import type { Content, Language } from "@/data/content";
+import Reveal from "./Reveal";
 
 interface HeroProps {
   content: Content;
@@ -18,34 +19,46 @@ export default function Hero({ content, language }: HeroProps) {
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <p className="text-sm font-medium text-blue-500 mb-4 tracking-wide uppercase">
-          {language === "tr" ? "Merhaba, ben" : "Hi, I'm"}
-        </p>
-        <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-6">
-          {content.name}
-        </h1>
-        <h2 className="text-2xl sm:text-3xl text-gray-500 dark:text-gray-400 font-light mb-8">
-          {content.title}
-        </h2>
-        <p className="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-10">
-          {content.about}
-        </p>
+        <Reveal>
+          <p className="text-sm font-medium text-blue-500 mb-4 tracking-wide uppercase">
+            {language === "tr" ? "Merhaba, ben" : "Hi, I'm"}
+          </p>
+          <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-6">
+            {content.name}
+          </h1>
+          <h2 className="text-2xl sm:text-3xl text-gray-500 dark:text-gray-400 font-light mb-8">
+            {content.title}
+          </h2>
+          <p className="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-10">
+            {content.about}
+          </p>
 
-        {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
-            href="#projects"
-            className="px-8 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/25"
-          >
-            {language === "tr" ? "Projelerimi Gör" : "View My Work"}
-          </a>
-          <a
-            href="#contact"
-            className="px-8 py-3 border border-gray-300 dark:border-gray-600 font-medium rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
-          >
-            {language === "tr" ? "İletişime Geç" : "Get In Touch"}
-          </a>
-        </div>
+          {/* CTA Buttons */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="#projects"
+              className="px-8 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/25"
+            >
+              {language === "tr" ? "Projelerimi Gör" : "View My Work"}
+            </a>
+            <a
+              href="/cv.pdf"
+              download="Aktan-Gultekin-CV.pdf"
+              className="px-8 py-3 border border-blue-600 text-blue-600 dark:text-blue-400 font-medium rounded-lg hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-colors inline-flex items-center gap-2"
+            >
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              {language === "tr" ? "CV'yi İndir" : "Download CV"}
+            </a>
+            <a
+              href="#contact"
+              className="px-8 py-3 border border-gray-300 dark:border-gray-600 font-medium rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+            >
+              {language === "tr" ? "İletişime Geç" : "Get In Touch"}
+            </a>
+          </div>
+        </Reveal>
 
         {/* Scroll indicator */}
         <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
