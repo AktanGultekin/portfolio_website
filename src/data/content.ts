@@ -5,6 +5,7 @@ export interface Project {
   description: string;
   tags: string[];
   link?: string;
+  liveLink?: string;
 }
 
 export interface Experience {
@@ -54,7 +55,8 @@ export const content: Record<Language, Content> = {
         description:
           "Bitirme projesi için AI destekli iş akışlarıyla tam frontend prototipi: 3 adımlı yaşam tarzı onboarding sihirbazı, çift yönlü ilan eşleştirme ve dinamik filtreleme/sıralama. Vitest birim testleri, localStorage oturum kalıcılığı ve GitHub Actions CI/CD hattı ile 6 kriterli uyumluluk puanlama modülü (0%–100%).",
         tags: ["React 19", "Vite 8", "Vitest"],
-        link: "https://ev-arkadasi-sistemi.netlify.app",
+        link: "https://github.com/AktanGultekin/EvArkadasim",
+        liveLink: "https://ev-arkadasi-sistemi.netlify.app",
       },
       {
         title: "OpenCV Yaklaşık Mesafe Hesaplayıcı",
@@ -146,7 +148,8 @@ export const content: Record<Language, Content> = {
         description:
           "Complete frontend prototype for a team graduation project built with AI-assisted workflows: 3-step lifestyle onboarding wizard, bidirectional listing matching, and dynamic filtering/sorting. Includes a 6-criteria compatibility scoring module (0%–100%) with Vitest unit tests, localStorage session persistence, and a GitHub Actions CI/CD pipeline.",
         tags: ["React 19", "Vite 8", "Vitest"],
-        link: "https://ev-arkadasi-sistemi.netlify.app",
+        link: "https://github.com/AktanGultekin/EvArkadasim",
+        liveLink: "https://ev-arkadasi-sistemi.netlify.app",
       },
       {
         title: "OpenCV Approximate Distance Calculator",

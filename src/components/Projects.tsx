@@ -20,9 +20,8 @@ export default function Projects({ content, language }: ProjectsProps) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {content.projects.map((project, index) => (
-            <a
+            <div
               key={index}
-              href={project.link || "#"}
               className="group relative p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-blue-500/50 dark:hover:border-blue-400/50 transition-all duration-300 hover:shadow-lg hover:shadow-blue-500/10"
             >
               {/* Project icon */}
@@ -32,15 +31,22 @@ export default function Projects({ content, language }: ProjectsProps) {
                 </svg>
               </div>
 
-              <h3 className="text-lg font-semibold mb-2 group-hover:text-blue-500 transition-colors">
-                {project.title}
-              </h3>
+              <a
+                href={project.link || "#"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block"
+              >
+                <h3 className="text-lg font-semibold mb-2 group-hover:text-blue-500 transition-colors">
+                  {project.title}
+                </h3>
+              </a>
               <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
                 {project.description}
               </p>
 
               {/* Tags */}
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 mb-4">
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
@@ -51,13 +57,33 @@ export default function Projects({ content, language }: ProjectsProps) {
                 ))}
               </div>
 
-              {/* Arrow icon */}
-              <div className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity">
+              {/* Live link (Netlify) - only if available */}
+              {project.liveLink && (
+                <a
+                  href={project.liveLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950 px-3 py-1.5 rounded-lg hover:bg-emerald-100 dark:hover:bg-emerald-900 transition-colors"
+                >
+                  <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.2l7.5 3.75L12 11.7 4.5 7.95 12 4.2zM4 9.15l7 3.5v7.3l-7-3.5V9.15zm16 0v7.3l-7 3.5v-7.3l7-3.5z"/>
+                  </svg>
+                  {language === "tr" ? "Canlı Demo" : "Live Demo"}
+                </a>
+              )}
+
+              {/* Arrow icon - links to GitHub */}
+              <a
+                href={project.link || "#"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity"
+              >
                 <svg className="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7m10 0v10" />
                 </svg>
-              </div>
-            </a>
+              </a>
+            </div>
           ))}
         </div>
       </div>
