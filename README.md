@@ -1,98 +1,83 @@
-# Portfolio Website
+# Aktan GÜLTEKİN
 
-Personal portfolio site for **Aktan GÜLTEKİN** — Software Developer. Built with [Next.js 16](https://nextjs.org), React 19 and Tailwind CSS 4.
+**Yazılım Geliştirici / Software Developer**
 
-**Live demo:** <https://portfolio-website-rose-beta-25.vercel.app/>
+📍 İzmir / Urla, Türkiye
+📧 aktansoftware@gmail.com
+📱 +90 553 301 13 34
+🔗 [LinkedIn](https://linkedin.com/in/aktangultekin) | [GitHub](https://github.com/AktanGultekin)
 
-## Features
+---
 
-- 🌐 **Bilingual** — Turkish / English toggle
-- 🌙 **Dark mode** — system-aware with manual override
-- 📱 **Fully responsive** — mobile-first design
-- ✨ **Scroll animations** — IntersectionObserver-based reveal effects
-- 🧭 **Active section tracking** — navbar highlights the current section
-- ⬆️ **Back to top** button
+## Hakkımda / About
 
-## Sections
+Bilgisayar Bilimleri öğrencisiyim; LLM tabanlı uygulama geliştirme, robotik yazılım modülleri ve kullanıcı testinde staj deneyimine sahibim. C# (.NET), Python, React ve SQL konularında pratik projelerle bilgisayar görüşü, yapay zekâ destekli geliştirme süreçleri ve web prototipleme üzerine çalışıyorum.
 
-| Section | Description |
-|---------|-------------|
-| **Hero / About** | Name, title, short bio, social links (GitHub, LinkedIn) |
-| **Projects** | 3 featured projects with tags and external links |
-| **Skills** | Categorized tech stack (Languages & Web, Data & AI, Tools) |
-| **Experience** | Work history + education timeline |
-| **Contact** | Email link + social media |
+Computer Science student with hands-on internship experience in LLM-powered application development, robotics software modules, and user testing. Skilled in C# (.NET), Python, React, and SQL, with practical projects in computer vision, AI-assisted development workflows, and web prototyping.
 
-## Tech Stack
+---
 
-- **Framework:** [Next.js 16](https://nextjs.org) (App Router)
-- **UI:** React 19, Tailwind CSS 4
-- **Language:** TypeScript
-- **Font:** Geist (via `next/font`)
-- **Deployment:** Vercel
+## Deneyim / Experience
 
-## Project Structure
+### Stajyer Yazılım Geliştirici — Humanas
+*Haz 2026 – Ağu 2026*
 
-```
-src/
-├── app/
-│   ├── layout.tsx          # Root layout (metadata, fonts)
-│   ├── page.tsx            # Main page — assembles all sections
-│   └── icon.svg            # Favicon
-├── components/
-│   ├── Navbar.tsx          # Fixed navbar with language & dark mode toggles
-│   ├── Hero.tsx            # Intro / about section
-│   ├── Projects.tsx        # Project cards grid
-│   ├── Skills.tsx          # Categorized skills display
-│   ├── Experience.tsx      # Work experience + education timeline
-│   ├── Contact.tsx         # Contact info & social links
-│   ├── Footer.tsx          # Footer with copyright
-│   ├── Reveal.tsx          # Scroll-triggered animation wrapper
-│   └── BackToTop.tsx       # Floating back-to-top button
-├── data/
-│   └── content.ts          # All site content (TR & EN) — single source of truth
-└── lib/
-    └── utils.ts            # Shared utilities
-```
+Şirket ürünlerinde kullanıcı testi gerçekleştirip bulguları ürün iyileştirmelerini desteklemek için raporladım. C# (.NET 10) ile adayların GitHub depolarını çekip teknik başvuruları şirket rubriklerine göre Gemini ve Claude API'leri kullanarak değerlendiren, yapılandırılmış CSV ve Markdown raporları üreten yapay zekâ destekli uygulamanın ~%90–95'ini geliştirdim.
 
-## Getting Started
+### Stajyer Yazılım Geliştirici — Lacivert Bilişim
+*Tem 2024 – Ağu 2024*
 
-Install dependencies and start the dev server:
+Python ile otonom restoran servis robotu Ar-Ge projesine (Lassist) katkıda bulundum. Google Speech Recognition ve RegEx ile konuşma-metne çeviri ve kural tabanlı diyalog işleme modülleri geliştirdim; monoküler OpenCV yüz yakınlık modülünü entegre ettim. İç mekân navigasyonu için LiDAR ve EKF tabanlı SLAM yaklaşımlarında teknik literatür ve mimari araştırması yaptım.
 
-```bash
-npm install
-npm run dev
-```
+### Stajyer Frontend Geliştirici — Lacivert Bilişim
+*Haz 2022 – Ağu 2022*
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+React 18, React-Bootstrap ve Axios ile dış REST API üzerinden 3 görünümlü tek sayfa stok yönetimi web arayüzü (giriş, çıkış, raporlama) geliştirdim.
 
-### Production Build
+---
 
-```bash
-npm run build
-npm start
-```
+## Eğitim / Education
 
-## Customization
+### Bilgisayar Bilimleri (Lisans) — Dokuz Eylül Üniversitesi
+*2023 – Günümüz | GPA: 2.72 / 4.00*
 
-All site content (text, projects, skills, experience, contact info) lives in a single file:
+Yazılım geliştirme, yapay zekâ ve robotik alanlarında derinleşiyorum; bitirme projem AI destekli eşleştirme platformu üzerine.
 
-```
-src/data/content.ts
-```
+### Bilgisayar Programcılığı (Ön Lisans) — İzmir Ekonomi Üniversitesi
+*2020 – 2022 | GPA: 3.38 / 4.00*
 
-Edit this file to update any text in both Turkish and English. No component changes needed.
+Temel programlama mantığı, veri yapıları, veritabanı yönetimi ve web geliştirme üzerine yoğun bir müfredatla donanım kazandım.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy is via the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme):
+## Beceriler / Skills
 
-1. Push this repo to GitHub
-2. Import it in Vercel
-3. Deploy — no extra configuration needed
+| Programlama Dilleri & Web | Yapay Zekâ & Bilgisayar Görüşü | Araçlar |
+|---|---|---|
+| C# (.NET 10) | LLM Entegrasyonu (Gemini, Claude) | Git / GitHub |
+| Python | Local LLMs (Qwen3.8, LM Studio) | GitHub Actions (CI/CD) |
+| Java | Agentic Workflows (VS Code + Cline) | Vitest |
+| SQL (MSSQL, MySQL) | OpenCV, cvzone, NumPy | ESLint |
+| JavaScript (React 18/19, Vite 8) | Google Speech Recognition | Jupyter Notebook, Linux |
 
-## Learn More
+---
 
-- [Next.js Documentation](https://nextjs.org/docs)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [React Documentation](https://react.dev)
+## Projeler / Projects
+
+### EvArkadaşım – Akıllı Oda Arkadaşı Eşleştirme Platformu
+*React 19 · Vite 8 · Vitest*
+[Canlı Demo](https://ev-arkadasi-sistemi.netlify.app)
+
+Bitirme projesi için AI destekli iş akışlarıyla tam frontend prototipi: 3 adımlı yaşam tarzı onboarding sihirbazı, çift yönlü ilan eşleştirme ve dinamik filtreleme/sıralama. Vitest birim testleri, localStorage oturum kalıcılığı ve GitHub Actions CI/CD hattı ile 6 kriterli uyumluluk puanlama modülü (0%–100%).
+
+### OpenCV Yaklaşık Mesafe Hesaplayıcı
+*Python · OpenCV · Arduino*
+[Kaynak Kod](https://github.com/AktanGultekin/OpenCV-Approximate-Distance-Calculator)
+
+Derinlik sensörü olmadan, 1280×720 2D web kamerası akışında OpenCV ve cvzone ile gerçek zamanlı göreli yakınlık tahmini prototipi. Hedef koordinatlarını ve bounding-box genişliğini UART seri iletişimi (115200 baud) üzerinden Arduino'ya 0°–180° servo açılarına eşliyor.
+
+### ASCII 3D Model Generator
+*Python · PyQt5 · NumPy*
+[Kaynak Kod](https://github.com/AktanGultekin/Ascii3DModelGenerator)
+
+PyQt5 ve Python ile geliştirilmiş, STL 3D modellerini gerçek zamanlı ASCII karakterleriyle görüntüleyen masaüstü uygulaması. Yüzey normalleri üzerinden ışıklandırma, X/Y/Z ekseninde döndürme ve %1–%400 yakınlaştırma desteği.
