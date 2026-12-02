@@ -11,10 +11,12 @@ interface NavbarProps {
 }
 
 const navLinks = [
+  { id: "home", tr: "Giriş", en: "Introduction" },
   { id: "about", tr: "Hakkımda", en: "About" },
   { id: "projects", tr: "Projeler", en: "Projects" },
   { id: "skills", tr: "Yetenekler", en: "Skills" },
   { id: "experience", tr: "Deneyim", en: "Experience" },
+  { id: "education", tr: "Eğitim", en: "Education" },
   { id: "contact", tr: "İletişim", en: "Contact" },
 ];
 

@@ -9,8 +9,8 @@ interface HeroProps {
 export default function Hero({ content, language }: HeroProps) {
   return (
     <section
-      id="about"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden"
+      id="home"
+      className="min-h-[70vh] flex items-center justify-center relative overflow-hidden"
     >
       {/* Background decoration */}
       <div className="absolute inset-0 -z-10">
@@ -30,7 +30,7 @@ export default function Hero({ content, language }: HeroProps) {
             {content.title}
           </h2>
           <p className="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-10">
-            {content.about}
+            {content.tagline}
           </p>
 
           {/* CTA Buttons */}

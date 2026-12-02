@@ -84,7 +84,7 @@ export default function Projects({ content, language }: ProjectsProps) {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute top-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity"
+                  className="absolute top-6 right-6 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity"
                 >
                   <svg className="w-5 h-5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 17L17 7M17 7H7m10 0v10" />

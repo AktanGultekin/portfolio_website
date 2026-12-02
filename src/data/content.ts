@@ -32,7 +32,10 @@ export interface Education {
 export interface Content {
   name: string;
   title: string;
+  tagline: string;
   about: string;
+  interests: string[];
+  languages: { name: string; level: string }[];
   projects: Project[];
   skills: SkillCategory[];
   education: Education[];
@@ -47,8 +50,23 @@ export const content: Record<Language, Content> = {
   tr: {
     name: "Aktan Gültekin",
     title: "Yazılım Geliştirici",
+    tagline:
+      "İzmir'de bilgisayar bilimleri öğrencisiyim; yapay zekâ ve robotik odaklı yazılım geliştiriyorum.",
     about:
-      "Bilgisayar Bilimleri öğrencisiyim; LLM tabanlı uygulama geliştirme, robotik yazılım modülleri ve kullanıcı testinde staj deneyimine sahibim. C# (.NET), Python, React ve SQL konularında pratik projelerle bilgisayar görüşü, yapay zekâ destekli geliştirme süreçleri ve web prototipleme üzerine çalışıyorum.",
+      "Üniversite yıllarım boyunca üç farklı stajda ürün ekiplerinin içine dahil oldum: kullanıcı testinden otonom servis robotu Ar-Ge'sine, LLM destekli değerlendirme araçlarından stok yönetimi arayüzüne kadar. Bu süreçte hem C# (.NET) ve Python ile backend modüllerini, hem de React tabanlı web arayüzlerini uçtan uca geliştirmeyi öğrendim.\n\nŞu an bitirme projem olan AI destekli eşleştirme platformu üzerinde çalışırken; yapay zekâ, agentic kodlama, robotik ve veri bilimi alanlarındaki merakımı pratik prototiplerle beslemeye devam ediyorum.",
+    interests: [
+      "Yapay Zekâ",
+      "Agentic Kodlama",
+      "Robotik",
+      "Bilgisayar Görüşü",
+      "Veri Bilimi",
+      "Full-Stack Geliştirme"
+    ],
+    languages: [
+      { name: "Türkçe", level: "Ana dil" },
+      { name: "İngilizce", level: "B2" },
+      { name: "Almanca", level: "A1" },
+    ],
     projects: [
       {
         title: "EvArkadaşım – Akıllı Oda Arkadaşı Eşleştirme Platformu",
@@ -139,8 +157,21 @@ export const content: Record<Language, Content> = {
   en: {
     name: "Aktan Gültekin",
     title: "Software Developer",
+    tagline:
+      "Computer science student in İzmir, building AI and robotics-focused software.",
     about:
-      "Computer Science student with hands-on internship experience in LLM-powered application development, robotics software modules, and user testing. Skilled in C# (.NET), Python, React, and SQL, with practical projects in computer vision, AI-assisted development workflows, and web prototyping.",
+      "Throughout my university years I've been embedded in product teams across three internships: from user testing to autonomous service robot R&D, from LLM-powered evaluation tools to stock management interfaces. Along the way I learned to build backend modules in C# (.NET) and Python as well as React-based web frontends end to end.\n\nI'm currently working on my graduation project, an AI-powered matching platform, while feeding my curiosity in artificial intelligence, agentic coding, robotics, and data science with hands-on prototypes.",
+    interests: [
+      "Artificial Intelligence",
+      "Agentic Coding",
+      "Robotics",
+      "Computer Vision",
+      "Data Science",
+    ],
+    languages: [
+      { name: "Turkish", level: "Native" },
+      { name: "English", level: "B2" },
+    ],
     projects: [
       {
         title: "EvArkadaşım – Smart Roommate Matching Platform",
