@@ -21,7 +21,7 @@ Computer Science student with hands-on internship experience in LLM-powered appl
 ### Stajyer Yazılım Geliştirici — Humanas
 *Haz 2026 – Ağu 2026*
 
-Şirket ürünlerinde kullanıcı testi gerçekleştirip bulguları ürün iyileştirmelerini desteklemek için raporladım. C# (.NET 10) ile adayların GitHub depolarını çekip teknik başvuruları şirket rubriklerine göre Gemini ve Claude API'leri kullanarak değerlendiren, yapılandırılmış CSV ve Markdown raporları üreten yapay zekâ destekli uygulamanın ~%90–95'ini geliştirdim.
+Ürün geliştirme süreçlerine katkıda bulundum; kullanıcı testi ve yapay zekâ destekli uygulama geliştirme üzerinde çalıştım.
 
 ### Stajyer Yazılım Geliştirici — Lacivert Bilişim
 *Tem 2024 – Ağu 2024*
