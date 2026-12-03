@@ -19,21 +19,44 @@ export default function Hero({ content, language }: HeroProps) {
       </div>
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <Reveal>
+        {/* Avatar with pulse ring */}
+        <Reveal delay={0}>
+          <div className="relative inline-block mb-8">
+            <div className="absolute inset-0 rounded-full bg-blue-500/20 animate-pulse-ring" />
+            <img
+              src="/avatar.jpg"
+              alt={content.name}
+              className="w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover border-4 border-white dark:border-gray-800 shadow-xl relative z-10 hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+        </Reveal>
+
+        <Reveal delay={100}>
           <p className="text-sm font-medium text-blue-500 mb-4 tracking-wide uppercase">
             {language === "tr" ? "Merhaba, ben" : "Hi, I'm"}
           </p>
+        </Reveal>
+
+        <Reveal delay={200}>
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-6">
             {content.name}
           </h1>
+        </Reveal>
+
+        <Reveal delay={300}>
           <h2 className="text-2xl sm:text-3xl text-gray-500 dark:text-gray-400 font-light mb-8">
             {content.title}
           </h2>
+        </Reveal>
+
+        <Reveal delay={400}>
           <p className="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-10">
             {content.tagline}
           </p>
+        </Reveal>
 
-          {/* CTA Buttons */}
+        {/* CTA Buttons */}
+        <Reveal delay={500}>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="#projects"

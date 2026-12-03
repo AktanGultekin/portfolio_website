@@ -6,9 +6,15 @@ interface RevealProps {
   children: ReactNode;
   className?: string;
   delay?: number;
+  direction?: "up" | "left" | "right";
 }
 
-export default function Reveal({ children, className = "", delay = 0 }: RevealProps) {
+export default function Reveal({
+  children,
+  className = "",
+  delay = 0,
+  direction = "up",
+}: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -17,10 +23,7 @@ export default function Reveal({ children, className = "", delay = 0 }: RevealPr
     if (!el) return;
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect();
-        }
+        setVisible(entry.isIntersecting);
       },
       { threshold: 0.15 }
     );
@@ -28,12 +31,21 @@ export default function Reveal({ children, className = "", delay = 0 }: RevealPr
     return () => observer.disconnect();
   }, []);
 
+  const hiddenTransform =
+    direction === "left"
+      ? "translate-x-[-32px]"
+      : direction === "right"
+        ? "translate-x-[32px]"
+        : "translate-y-8";
+
   return (
     <div
       ref={ref}
       style={{ transitionDelay: `${delay}ms` }}
       className={`transition-all duration-700 ease-out ${
-        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+        visible
+          ? "opacity-100 translate-x-0 translate-y-0"
+          : `opacity-0 ${hiddenTransform}`
       } ${className}`}
     >
       {children}

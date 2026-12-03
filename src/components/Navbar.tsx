@@ -64,7 +64,7 @@ export default function Navbar({
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#" className="text-xl font-bold tracking-tight">
+          <a href="#" className="text-xl font-bold tracking-tight hover:scale-105 transition-transform duration-300">
             AG<span className="text-blue-500">.</span>
           </a>
 
@@ -74,13 +74,16 @@ export default function Navbar({
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className={`text-sm font-medium transition-colors ${
+                className={`text-sm font-medium transition-all duration-300 relative ${
                   activeSection === link.id
                     ? "text-blue-500 dark:text-blue-400"
                     : "text-gray-600 dark:text-gray-300 hover:text-blue-500 dark:hover:text-blue-400"
                 }`}
               >
                 {language === "tr" ? link.tr : link.en}
+                {activeSection === link.id && (
+                  <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-blue-500 rounded-full" />
+                )}
               </a>
             ))}
           </div>
@@ -90,7 +93,7 @@ export default function Navbar({
             {/* Language Toggle */}
             <button
               onClick={() => setLanguage(language === "tr" ? "en" : "tr")}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-300 hover:-translate-y-0.5"
             >
               <span className={language === "tr" ? "" : "opacity-40"}>🇹🇷</span>
               <span className={language === "en" ? "" : "opacity-40"}>🇬🇧</span>
@@ -99,7 +102,7 @@ export default function Navbar({
             {/* Dark Mode Toggle */}
             <button
               onClick={toggleDarkMode}
-              className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+              className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-300 hover:scale-110"
               aria-label="Toggle dark mode"
             >
               {darkMode ? (

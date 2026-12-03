@@ -26,7 +26,7 @@ export default function Footer({ language }: FooterProps) {
         <a
           href="/cv.pdf"
           download="Aktan-Gultekin-CV.pdf"
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-blue-500/40 text-blue-600 dark:text-blue-400 text-sm font-medium hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-colors"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-blue-500/40 text-blue-600 dark:text-blue-400 text-sm font-medium hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md hover:shadow-blue-500/10"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />

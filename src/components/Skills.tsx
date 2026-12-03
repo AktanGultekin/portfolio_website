@@ -22,7 +22,7 @@ export default function Skills({ content, language }: SkillsProps) {
           {content.skills.map((category) => (
             <div
               key={category.title}
-              className="p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"
+              className="p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
               <h3 className="text-lg font-semibold mb-4 text-blue-600 dark:text-blue-400">
                 {category.title}
@@ -31,7 +31,7 @@ export default function Skills({ content, language }: SkillsProps) {
                 {category.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-3 py-1.5 text-sm font-medium rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300"
+                    className="px-3 py-1.5 text-sm font-medium rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-blue-100 dark:hover:bg-blue-950/40 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300"
                   >
                     {skill}
                   </span>

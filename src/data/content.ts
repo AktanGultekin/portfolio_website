@@ -51,7 +51,7 @@ export const content: Record<Language, Content> = {
     name: "Aktan Gültekin",
     title: "Yazılım Geliştirici",
     tagline:
-      "İzmir'de bilgisayar bilimleri öğrencisiyim; yapay zekâ ve robotik odaklı yazılım geliştiriyorum.",
+      "İzmir'de bilgisayar bilimleri öğrencisiyim; yapay zekâ ve full-stack odaklı yazılım geliştiriyorum.",
     about:
       "Üniversite yıllarım boyunca üç farklı stajda ürün ekiplerinin içine dahil oldum: kullanıcı testinden otonom servis robotu Ar-Ge'sine, LLM destekli değerlendirme araçlarından stok yönetimi arayüzüne kadar. Bu süreçte hem C# (.NET) ve Python ile backend modüllerini, hem de React tabanlı web arayüzlerini uçtan uca geliştirmeyi öğrendim.\n\nŞu an bitirme projem olan AI destekli eşleştirme platformu üzerinde çalışırken; yapay zekâ, agentic kodlama, robotik ve veri bilimi alanlarındaki merakımı pratik prototiplerle beslemeye devam ediyorum.",
     interests: [
@@ -158,7 +158,7 @@ export const content: Record<Language, Content> = {
     name: "Aktan Gültekin",
     title: "Software Developer",
     tagline:
-      "Computer science student in İzmir, building AI and robotics-focused software.",
+      "Computer science student in İzmir, building AI and full-stack focused software.",
     about:
       "Throughout my university years I've been embedded in product teams across three internships: from user testing to autonomous service robot R&D, from LLM-powered evaluation tools to stock management interfaces. Along the way I learned to build backend modules in C# (.NET) and Python as well as React-based web frontends end to end.\n\nI'm currently working on my graduation project, an AI-powered matching platform, while feeding my curiosity in artificial intelligence, agentic coding, robotics, and data science with hands-on prototypes.",
     interests: [
@@ -167,10 +167,12 @@ export const content: Record<Language, Content> = {
       "Robotics",
       "Computer Vision",
       "Data Science",
+      "Full-Stack Development"
     ],
     languages: [
       { name: "Turkish", level: "Native" },
       { name: "English", level: "B2" },
+      { name: "German", level: "A1" }
     ],
     projects: [
       {

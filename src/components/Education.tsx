@@ -20,7 +20,7 @@ export default function Education({ content, language }: EducationProps) {
 
         <div className="space-y-4">
           {content.education.map((edu, i) => (
-            <div key={i} className="p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm">
+            <div key={i} className="p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
               <span className="text-xs font-medium text-blue-500 uppercase tracking-wide">
                 {edu.period}
               </span>
