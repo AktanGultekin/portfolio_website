@@ -128,7 +128,7 @@ export const content: Record<Language, Content> = {
         company: "Humanas",
         period: "Haz 2026 – Ağu 2026",
         description:
-          "Şirket ürünlerinde kullanıcı testi gerçekleştirip bulguları ürün iyileştirmelerini desteklemek için raporladım. C# (.NET 10) ile adayların GitHub depolarını çekip teknik başvuruları şirket rubriklerine göre Gemini ve Claude API'leri kullanarak değerlendiren, yapılandırılmış CSV ve Markdown raporları üreten yapay zekâ destekli uygulamanın ~%90–95'ini geliştirdim.",
+          "Ürün geliştirme süreçlerine katkıda bulundum; kullanıcı testi ve yapay zekâ destekli uygulama geliştirme üzerinde çalıştım.",
       },
       {
         role: "Stajyer Yazılım Geliştirici ",
@@ -231,11 +231,11 @@ export const content: Record<Language, Content> = {
     ],
     experiences: [
       {
-        role: " Software Developer Intern",
+        role: "Software Developer Intern",
         company: "Humanas",
         period: "Jun 2026 – Aug 2026",
         description:
-          "Carried out user testing on company products and reported findings to support product improvements. Developed ~90–95% of an AI-powered application in C# (.NET 10) that fetches candidate GitHub repositories and evaluates technical submissions against company rubrics using Gemini and Claude APIs, generating structured CSV and Markdown reports.",
+          "Contributed to product development processes; worked on user testing and AI-powered application development.",
       },
       {
         role: "Software Developer Intern",
